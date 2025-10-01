@@ -1,0 +1,87 @@
+
+.titulos1{
+       color: darkgreen;
+       padding: 10px;
+       font-size: 50px;
+       font-family: Arial, sans-serif;
+}
+.titulos2{
+       color: greenyellow;
+       padding: 10px;
+       font-size: 30px;
+       font-family: Arial, sans-serif;
+}
+.contenedor {
+      text-align: center; /* Centra contenido inline horizontalmente */
+      border: 1px solid #ccc;
+      padding: 20px;
+      width: 300px;
+      margin: 30px auto; /* Centra el div en la página */
+      background-color: #f9f9f9;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+.contenedor img {
+      display: inline-block; /* Hace que la imagen sea inline para heredar text-align */
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.descripcion {
+      margin-top: 10px;
+      font-size: 1rem;
+      color: #333;
+      font-family: Arial, sans-serif;
+}
+
+body{
+background:lightyellow;	
+color: black;
+margin: 20px;
+padding: 20px;
+}
+
+header{
+	padding: 10px;
+}
+h1{
+	text-align: center;
+	color: green;
+	font-size: 60px;
+	font-family: inherit;
+  margin: 20px;
+  padding: 20px;
+}
+a:link, a:visited {
+  background-color: red;
+  color:white;
+  border:4px solid black;
+  padding: 14px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover, a:active {
+  background-color: limegreen;
+  border:4px solid lightgrey;
+}
+
+.footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: red;
+  color: white;
+  text-align: center;
+}
+/*--h2{
+	color: red;
+	padding: 10px;
+  font-size: 40px;
+}
+--*/
+
+
